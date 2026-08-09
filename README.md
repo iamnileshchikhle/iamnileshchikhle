@@ -1,119 +1,288 @@
+<div align="center">
+
 # 👋 Hi, I'm Nilesh Chikhle
 
-### Full-Stack Developer | React.js & Node.js | Building scalable applications and solving complex problems 🚀
+### Full-Stack Developer focused on React & Node.js
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=600&lines=React.js+%7C+Node.js+%7C+Express.js;Full-Stack+Web+Development;REST+API+Development;CRM+Development+%26+Modernization;Building+%7C+Optimizing+%7C+Improving" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://nileshchikhle1102.github.io/myportfolio/">
+  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-111827?style=for-the-badge" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/nileshchikhle/">
+  <img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/>
+</a>
+<a href="mailto:chikhlenilesh@gmail.com">
+  <img src="https://img.shields.io/badge/📧_Email-Contact-EA4335?style=for-the-badge" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=nileshchikhle1102&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 I'm a **Full-Stack Developer** with **4.5+ years of experience** building and maintaining web applications, with a strong focus on **React.js, Node.js, REST APIs, and CRM development**.
 
 I started my career as a **Software Developer** and progressed into a **Senior Software Engineer** role at **SimpleWorks Solutions**, where I work across frontend and backend development, application modernization, new feature development, and code optimization.
 
-* 💻 **Senior Software Engineer** at **SimpleWorks Solutions**, Nagpur
-* ⚛️ Focused on **React.js, JavaScript, Node.js, Express.js, and REST APIs**
-* 🏗️ Experienced in **CRM development and application modernization**
-* ⚡ Passionate about **code optimization, performance, and maintainable software**
-* 👥 Manage and provide technical guidance to a **team of 4 developers**
-* 🔍 Experienced in **code reviews, debugging, API development, and production support**
-* 🚀 Interested in **full-stack architecture, scalable applications, and modern web technologies**
-* 📫 Reach me at **[chikhlenilesh@gmail.com](mailto:chikhlenilesh@gmail.com)**
+- 💻 Full-Stack Developer focused on **React.js & Node.js**
+- ⚛️ Building modern frontend applications with **React.js**
+- 🟢 Developing backend services and APIs with **Node.js & Express.js**
+- 🏗️ Experienced in **CRM development and application modernization**
+- ⚡ Focused on **code optimization, performance, and maintainability**
+- 👥 Managing and providing technical guidance to a **team of 4 developers**
+- 🔍 Experienced with **REST APIs, debugging, code reviews, and production support**
+- 🚀 Interested in **scalable applications, architecture, and modern web technologies**
 
 ---
 
-### 🧰 Tech Stack
+## 🚀 What I Do
 
-| Layer              | Technologies                                                                                         |
-| ------------------ | ---------------------------------------------------------------------------------------------------- |
-| **Languages**      | JavaScript (ES6+), PHP, SQL, HTML, CSS                                                               |
-| **Frontend**       | React.js, Next.js, Material UI, Redux, React Query, Zustand                                          |
-| **Backend**        | Node.js, Express.js, REST APIs, Microservices                                                        |
-| **Databases**      | MySQL, MS SQL, Oracle, MongoDB                                                                       |
-| **Tools & DevOps** | Git, GitHub, Docker, CI/CD, GitHub Actions, JIRA                                                     |
-| **Architecture**   | Full-Stack Development, Application Modernization, Scalable Applications, Service-Based Architecture |
+<div align="center">
 
----
+| 💻 Build | ⚡ Optimize | 🏗️ Modernize | 👥 Lead |
+|:---:|:---:|:---:|:---:|
+| Full-Stack Apps | Application Performance | CRM Systems | Team of 4 |
+| React + Node.js | Code Quality | Legacy Applications | Code Reviews |
+| REST APIs | Maintainability | Frontend Modernization | Technical Guidance |
 
-### 💼 Professional Experience
-
-#### 🏢 SimpleWorks Solutions — Nagpur, India
-
-**Senior Software Engineer**
-*May 2026 – Present*
-
-* 🚀 Develop and enhance enterprise CRM applications using **React.js, Node.js, REST APIs, and database-driven architecture**
-* 🏗️ Lead development of new product enhancements and translate business requirements into production-ready solutions
-* ⚡ Optimize existing application code and workflows to improve maintainability, performance, and reliability
-* 👥 Manage and coordinate a **team of 4 developers**, including task assignment, technical guidance, progress tracking, and delivery
-* 🔍 Review code and Git pull requests to maintain code quality and consistent development practices
-* 🔧 Work across frontend and backend layers, including React.js interfaces, Node.js services, APIs, business logic, and database integrations
-* 🔄 Contribute to **CRM modernization** by improving legacy application components and introducing maintainable development patterns
-
-**Software Developer**
-*November 2021 – April 2026*
-
-* 💻 Developed and maintained CRM functionality using **JavaScript, React.js, Node.js, REST APIs, and relational databases**
-* 🚀 Built new application features and client-specific enhancements based on functional and business requirements
-* ⚛️ Worked on frontend modernization and component development using React.js
-* 🔌 Developed and integrated REST APIs for frontend and backend application functionality
-* ⚡ Optimized existing code and application workflows to improve software quality and execution efficiency
-* 🗄️ Worked with **MySQL, MS SQL, and Oracle** for application development and troubleshooting
-* 🛠️ Participated in debugging, issue resolution, testing, and production support
-* 🔀 Collaborated through Git-based development workflows, code reviews, and pull-request reviews
+</div>
 
 ---
 
-### 🏗️ What I Work On
+## 🧰 Tech Stack
 
-* **CRM & Enterprise Applications** — Developing and modernizing production CRM systems
-* **Frontend Engineering** — Building maintainable React.js interfaces and reusable components
-* **Backend Development** — Developing Node.js services and REST APIs
-* **Application Modernization** — Improving existing applications and moving toward modern development patterns
-* **Performance Optimization** — Identifying and improving inefficient code and application workflows
-* **Team Leadership** — Guiding a team of 4 developers through development, reviews, and delivery
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css" alt="Frontend technologies"/>
+</p>
+
+`JavaScript` `React.js` `Next.js` `HTML` `CSS` `Material UI` `Redux` `React Query` `Zustand`
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies"/>
+</p>
+
+`Node.js` `Express.js` `REST APIs` `Microservices`
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Database technologies"/>
+</p>
+
+`MongoDB` `MySQL` `MS SQL` `Oracle`
+
+### Tools & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions" alt="Tools and DevOps"/>
+</p>
+
+`Git` `GitHub` `Docker` `CI/CD` `GitHub Actions` `JIRA`
 
 ---
 
-### 🚀 Projects
+## 💼 Professional Experience
 
-> Project details will be added here as they are documented and verified.
+<details open>
+<summary><b>🏢 SimpleWorks Solutions — Nagpur, India</b></summary>
 
-I'm currently maintaining this section to include only projects that I have actually developed, along with their technologies, contributions, and verified technical achievements.
+### Senior Software Engineer
+**May 2026 – Present**
+
+- 🚀 Develop and enhance enterprise CRM applications using **React.js, Node.js, REST APIs, and database-driven architecture**
+- 🏗️ Lead development of new product enhancements and translate business requirements into production-ready solutions
+- ⚡ Optimize existing application code and workflows to improve maintainability, performance, and reliability
+- 👥 Manage and coordinate a **team of 4 developers**, including task assignment, technical guidance, progress tracking, and delivery
+- 🔍 Review code and Git pull requests to maintain code quality and consistent development practices
+- 🔧 Work across frontend and backend layers, including React.js interfaces, Node.js services, APIs, business logic, and database integrations
+- 🔄 Contribute to **CRM modernization** by improving legacy application components and introducing maintainable development patterns
+- 🤝 Collaborate with product and development teams to analyze requirements and deliver application enhancements
+
+### Software Developer
+**November 2021 – April 2026**
+
+- 💻 Developed and maintained CRM functionality using **JavaScript, React.js, Node.js, REST APIs, and relational databases**
+- 🚀 Built new application features and client-specific enhancements based on functional and business requirements
+- ⚛️ Worked on frontend modernization and component development using React.js
+- 🔌 Developed and integrated REST APIs for frontend and backend application functionality
+- ⚡ Optimized existing code and application workflows to improve software quality and execution efficiency
+- 🗄️ Worked with **MySQL, MS SQL, and Oracle** for application development and troubleshooting
+- 🛠️ Participated in debugging, issue resolution, testing, and production support
+- 🔀 Collaborated through Git-based development workflows, code reviews, and pull-request reviews
+
+</details>
 
 ---
 
-### 🎓 Education
+## 🚀 Featured Projects
 
-**Bachelor of Technology (B.Tech)**
+### 📡 Communication Integration Framework — CIF
+
+**Build Once. Connect Everywhere.**
+
+A Node.js-based communication integration framework designed to provide a reusable approach for integrating communication providers into applications.
+
+**Focus:**
+
+`Node.js` `JavaScript` `REST APIs` `API Integration` `WhatsApp Cloud API`
+
+> More project details and repository information will be added as the project develops.
+
+---
+
+## 🏗️ Engineering Focus
+
+```text
+                    ┌─────────────────────┐
+                    │    Web Application   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │     React.js         │
+                    │    Frontend Layer    │
+                    └──────────┬──────────┘
+                               │
+                         REST APIs
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │     Node.js         │
+                    │  Express.js / APIs  │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   Business Logic    │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ Database / Services │
+                    └─────────────────────┘
+```
+
+### Things I Like Working On
+
+- 🏗️ Application modernization
+- ⚛️ Frontend architecture
+- 🟢 Node.js backend development
+- 🔌 REST API design and integration
+- ⚡ Performance optimization
+- 🧩 Maintainable and reusable code
+- 🔍 Debugging and production problem solving
+- 👥 Team collaboration and technical guidance
+
+---
+
+## 🔭 Currently Exploring
+
+<div align="center">
+
+`Generative AI` · `LLMs` · `RAG` · `AI Agents` · `MCP` · `OpenAI APIs` · `Advanced Node.js` · `System Design`
+
+</div>
+
+I'm expanding my full-stack JavaScript background toward **AI-powered applications and modern backend architecture**.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nileshchikhle1102&show_icons=true&hide_border=true&rank_icon=github" alt="Nilesh's GitHub Stats"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nileshchikhle1102&layout=compact&hide_border=true" alt="Top Languages"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=nileshchikhle1102&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nileshchikhle1102&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+
+</div>
+
+---
+
+## 💬 Ask Me About
+
+<div align="center">
+
+`React.js` · `Node.js` · `Express.js` · `JavaScript` · `REST APIs` · `CRM Development`
+
+`Application Modernization` · `Performance Optimization` · `Frontend Development` · `Backend Development`
+
+</div>
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)**  
 G.H. Raisoni University — 2021
 
 ---
 
-### 📚 Currently Learning & Exploring
+## 🧭 Quick Facts
 
-* 🤖 Generative AI and LLM application development
-* 🔗 AI APIs and AI-powered applications
-* 🧠 RAG and AI agent development
-* 🔌 Model Context Protocol (MCP)
-* ⚡ Modern Node.js backend development
-* 🏗️ Scalable application architecture and system design
-
----
-
-### 🧭 Quick Facts
-
-* 💻 Full-Stack Developer focused on **React.js & Node.js**
-* ⚛️ React.js enthusiast
-* 🟢 Node.js backend development
-* 🔧 Love improving and modernizing existing applications
-* ⚡ Enjoy solving complex technical problems
-* 👥 Team of 4 developers
-* 🚀 Always building, improving, and learning
+- 💻 Full-Stack Developer focused on **React.js & Node.js**
+- 🏗️ Experienced in **CRM development and application modernization**
+- ⚡ Enjoy solving complex problems and optimizing applications
+- 👥 Manage a **team of 4 developers**
+- 🔧 Hands-on with frontend and backend development
+- 🚀 Building toward **AI-powered applications and modern software architecture**
 
 ---
 
-### 📫 Connect With Me
+## 📫 Connect With Me
 
-* **Email:** [chikhlenilesh@gmail.com](mailto:chikhlenilesh@gmail.com)
-* **LinkedIn:** [linkedin.com/in/nileshchikhle](https://www.linkedin.com/in/nileshchikhle)
-* **Portfolio:** [nileshchikhle1102.github.io/myportfolio](https://nileshchikhle1102.github.io/myportfolio)
+<div align="center">
+
+<a href="https://nileshchikhle1102.github.io/myportfolio/">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/nileshchikhle/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:chikhlenilesh@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Build. Solve. Optimize. 🚀
+
+*Always improving, one commit at a time.*
+
+</div>
